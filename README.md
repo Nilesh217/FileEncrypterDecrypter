@@ -15,6 +15,9 @@ The core encryption relies on **Fernet** (from the Python `cryptography` library
 * **Intuitive GUI:** Features straightforward controls for key input and opens native system file dialogs for selecting target files. 
 * **In-Place Processing:** Safely overwrites the original file with the encrypted or decrypted data, preventing duplicate file clutter.
 
+<img width="622" height="347" alt="{B312735F-B703-48E9-B301-D4D8D660C858}" src="https://github.com/user-attachments/assets/032c5dd3-146a-41c3-9f55-e56d7d3d492d" />
+
+
 ## 🚀 Installation & Setup
 
 ### Prerequisites
